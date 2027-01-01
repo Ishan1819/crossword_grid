@@ -1,0 +1,11 @@
+{
+  "preferred_topics": [
+    "sports",
+    "entertainment",
+    "current_affairs"
+  ],
+  "clue_style": "clear_direct_news_summary",
+  "difficulty": "easier",
+  "avoid_obscure_references": true,
+  "round": 2
+}

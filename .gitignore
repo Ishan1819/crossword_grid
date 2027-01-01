@@ -1,0 +1,5 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+dubdub AI intern assignment - crossword engine.pdf/
