@@ -2,52 +2,124 @@
   "news_date": "2026-12-28",
   "articles": [
     {
-      "title": "India Women defeat South Africa in the opening T20I",
+      "id": "D2-S01",
+      "title": "India Women defeat South Africa in the first T20I",
       "category": "sports",
-      "summary": "India Women defeated South Africa Women by five wickets at Benoni. Shafali Verma scored an unbeaten 61.",
+      "summary": "India Women defeated South Africa by five wickets at Benoni. Shafali Verma scored an unbeaten 61 runs.",
       "url": "https://www.jagranjosh.com/articles/school-assembly-news-headlines-for-december-28-2026-cm-kamal-yojana-south-africa-vs-india-salman-khan-ibps-clerk-and-other-news-1800021182-1",
-      "published_date": "2026-12-28",
-      "source": "Jagran Josh"
+      "published_date": "2026-12-28"
     },
     {
-      "title": "Uday Saharan scores 196 in the Vijay Hazare Trophy",
+      "id": "D2-S02",
+      "title": "Uday Saharan scores 196 against Goa",
       "category": "sports",
-      "summary": "Punjab captain Uday Saharan scored 196 runs from 107 balls against Goa and hit 18 sixes.",
+      "summary": "Punjab captain Uday Saharan scored 196 runs from 107 balls in the Vijay Hazare Trophy match against Goa.",
       "url": "https://www.jagranjosh.com/articles/school-assembly-news-headlines-for-december-28-2026-cm-kamal-yojana-south-africa-vs-india-salman-khan-ibps-clerk-and-other-news-1800021182-1",
-      "published_date": "2026-12-28",
-      "source": "Jagran Josh"
+      "published_date": "2026-12-28"
     },
     {
-      "title": "Government introduces three bills to amend intellectual property laws",
+      "id": "D2-S03",
+      "title": "Manchester City defeat Newcastle United",
+      "category": "sports",
+      "summary": "Manchester City defeated Newcastle United 2-1 in the Premier League, with Erling Haaland and Jeremy Doku scoring.",
+      "url": "https://www.jagranjosh.com/articles/school-assembly-news-headlines-for-december-28-2026-cm-kamal-yojana-south-africa-vs-india-salman-khan-ibps-clerk-and-other-news-1800021182-1",
+      "published_date": "2026-12-28"
+    },
+    {
+      "id": "D2-S04",
+      "title": "Richa Ghosh reaches 100 T20I appearances",
+      "category": "sports",
+      "summary": "Indian wicketkeeper-batter Richa Ghosh reached 100 appearances in women's T20 International cricket.",
+      "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-december-28-2026-top-12-national-international-sports-and-business-news/amp_articleshow/137081507.cms",
+      "published_date": "2026-12-28"
+    },
+    {
+      "id": "D2-S05",
+      "title": "Indian grandmasters compete in Istanbul",
+      "category": "sports",
+      "summary": "Indian chess players Arjun Erigaisi and R Praggnanandhaa competed in the World Rapid Championship in Istanbul.",
+      "url": "https://www.jagranjosh.com/articles/school-assembly-news-headlines-for-december-28-2026-cm-kamal-yojana-south-africa-vs-india-salman-khan-ibps-clerk-and-other-news-1800021182-1",
+      "published_date": "2026-12-28"
+    },
+    {
+      "id": "D2-E01",
+      "title": "Shah Rukh Khan's King continues its box-office run",
+      "category": "entertainment",
+      "summary": "Shah Rukh Khan and Suhana Khan's film King continued its theatrical run and attracted attention for its box-office performance.",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/page-2119",
+      "published_date": "2026-12-28"
+    },
+    {
+      "id": "D2-E02",
+      "title": "Piyush Mishra reflects on his theatre career",
+      "category": "entertainment",
+      "summary": "Actor Piyush Mishra discussed his experience in theatre and reflected on the two decades he spent working in the field.",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/page-2119",
+      "published_date": "2026-12-28"
+    },
+    {
+      "id": "D2-E03",
+      "title": "Taapsee Pannu comments on the feminism debate",
+      "category": "entertainment",
+      "summary": "Actor Taapsee Pannu shared her views on the feminism debate and Genelia Deshmukh's online criticism.",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/page-2119",
+      "published_date": "2026-12-28"
+    },
+    {
+      "id": "D2-E04",
+      "title": "Indian Idol Legends Return announces its winners",
+      "category": "entertainment",
+      "summary": "Indian Idol Legends Return concluded with Sayli Kamble Patil and Ashish Kulkarni announced as winners.",
+      "url": "https://www.bollywoodhungama.com/features/",
+      "published_date": "2026-12-28"
+    },
+    {
+      "id": "D2-E05",
+      "title": "Salman Khan's Monster attracts attention",
+      "category": "entertainment",
+      "summary": "The first glimpse of Salman Khan's upcoming film Monster attracted attention, with Nayanthara among its cast members.",
+      "url": "https://economictimes.indiatimes.com/entertainment/bollywood",
+      "published_date": "2026-12-28"
+    },
+    {
+      "id": "D2-C01",
+      "title": "Rahul Gandhi questions the government over Adani",
       "category": "current_affairs",
-      "summary": "The government introduced bills in the Rajya Sabha concerning designs, trademarks and geographical indications.",
-      "url": "https://indianexpress.com/article/india/india-news-updates-28-december-2026-delhi-rain-aqi-mumbai-lucknow-weather-parliament-winter-session-breaking-news-11023568/lite/",
-      "published_date": "2026-12-28",
-      "source": "The Indian Express"
+      "summary": "During a Lok Sabha discussion, Rahul Gandhi questioned the government over allegations involving Gautam Adani and tribal land.",
+      "url": "https://indianexpress.com/article/india/india-news-updates-28-december-2026-delhi-rain-aqi-mumbai-lucknow-weather-parliament-winter-session-breaking-news-11023568/",
+      "published_date": "2026-12-28"
     },
     {
-      "title": "Finance Minister moves three GST amendment bills",
-      "category": "business",
-      "summary": "Finance Minister Nirmala Sitharaman moved amendments to the Central GST, Integrated GST and Union Territory GST laws in the Rajya Sabha.",
-      "url": "https://indianexpress.com/article/india/india-news-updates-28-december-2026-delhi-rain-aqi-mumbai-lucknow-weather-parliament-winter-session-breaking-news-11023568/lite/",
-      "published_date": "2026-12-28",
-      "source": "The Indian Express"
+      "id": "D2-C02",
+      "title": "Lok Sabha discusses tribal development",
+      "category": "current_affairs",
+      "summary": "The Lok Sabha began a discussion on tribal dignity, opportunities and inclusive development during the Winter Session.",
+      "url": "https://indianexpress.com/article/india/india-news-updates-28-december-2026-delhi-rain-aqi-mumbai-lucknow-weather-parliament-winter-session-breaking-news-11023568/",
+      "published_date": "2026-12-28"
     },
     {
-      "title": "Manchester City defeat Newcastle United in the Premier League",
-      "category": "sports",
-      "summary": "Manchester City beat Newcastle United 2-1, with Erling Haaland and Jeremy Doku scoring.",
-      "url": "https://www.jagranjosh.com/articles/school-assembly-news-headlines-for-december-28-2026-cm-kamal-yojana-south-africa-vs-india-salman-khan-ibps-clerk-and-other-news-1800021182-1",
-      "published_date": "2026-12-28",
-      "source": "Jagran Josh"
+      "id": "D2-C03",
+      "title": "Parliament considers amendments to national highways law",
+      "category": "current_affairs",
+      "summary": "Union Minister Nitin Gadkari introduced the National Highways Amendment Bill in the Lok Sabha.",
+      "url": "https://indianexpress.com/article/india/india-news-updates-28-december-2026-delhi-rain-aqi-mumbai-lucknow-weather-parliament-winter-session-breaking-news-11023568/",
+      "published_date": "2026-12-28"
     },
     {
-      "title": "India's economic activity growth slows in November",
-      "category": "business",
-      "summary": "An ICRA report said India's economic activity growth slowed to 6.7 percent in November from 12.7 percent in October.",
-      "url": "https://www.jagranjosh.com/articles/school-assembly-news-headlines-for-december-28-2026-cm-kamal-yojana-south-africa-vs-india-salman-khan-ibps-clerk-and-other-news-1800021182-1",
-      "published_date": "2026-12-28",
-      "source": "Jagran Josh"
+      "id": "D2-C04",
+      "title": "India's weather department warns of heavy snowfall",
+      "category": "current_affairs",
+      "summary": "The India Meteorological Department issued alerts for heavy rainfall and snowfall in Jammu and Kashmir and Ladakh.",
+      "url": "https://saachibaat.com/politics/todays-top-news-28-december-2026/",
+      "published_date": "2026-12-28"
+    },
+    {
+      "id": "D2-C05",
+      "title": "Prime Minister discusses India's economic growth",
+      "category": "current_affairs",
+      "summary": "Narendra Modi discussed India's economic growth, agricultural exports and national development during Mann Ki Baat.",
+      "url": "https://saachibaat.com/politics/todays-top-news-28-december-2026/",
+      "published_date": "2026-12-28"
     }
   ]
 }

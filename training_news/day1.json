@@ -2,52 +2,124 @@
   "news_date": "2026-12-27",
   "articles": [
     {
-      "title": "India beat Sri Lanka by 17 runs to complete a 3-0 T20I series sweep",
+      "id": "D1-S01",
+      "title": "Shreyanka Patil sets a women's List A world record",
       "category": "sports",
-      "summary": "India defeated Sri Lanka by 17 runs in the third T20I at Pune, completing a 3-0 series sweep.",
-      "url": "https://blackbook.co.in/current-affairs/december-2026",
-      "published_date": "2026-12-27",
-      "source": "Blackbook"
+      "summary": "Indian cricketer Shreyanka Patil scored 31 runs in one over, setting a women's List A world record.",
+      "url": "https://www.thedailyjagran.com/education/news/todays-school-assembly-news-headline-december-27-check-top-national-international-and-sports-news-here-10341421",
+      "published_date": "2026-12-27"
     },
     {
-      "title": "Shreyanka Patil sets women's List A record with 31 runs in an over",
+      "id": "D1-S02",
+      "title": "India faces Sri Lanka in the final T20 International",
       "category": "sports",
-      "summary": "Karnataka batter Shreyanka Patil scored 31 runs in one over against Tripura in the Senior Women's One-Day Trophy.",
-      "url": "https://blackbook.co.in/current-affairs/december-2026",
-      "published_date": "2026-12-27",
-      "source": "Blackbook"
+      "summary": "India played Sri Lanka in the third men's T20 International in Pune after securing the series.",
+      "url": "https://indianexpress.com/archive/2026/12/27/",
+      "published_date": "2026-12-27"
     },
     {
-      "title": "Sourav Kothari wins Asian Billiards Championship",
+      "id": "D1-S03",
+      "title": "Indian chess players compete at the World Rapid Championship",
       "category": "sports",
-      "summary": "Indian cueist Sourav Kothari defeated Min Sithu Tun in Bangkok to win the Asian Billiards Championship.",
-      "url": "https://blackbook.co.in/current-affairs/december-2026",
-      "published_date": "2026-12-27",
-      "source": "Blackbook"
+      "summary": "Indian chess players including Arjun Erigaisi and R Praggnanandhaa competed in the World Rapid Championship.",
+      "url": "https://indianexpress.com/archive/2026/12/27/",
+      "published_date": "2026-12-27"
     },
     {
-      "title": "India's foreign exchange reserves reported at 700.87 billion dollars",
-      "category": "business",
-      "summary": "India's foreign exchange reserves declined by 1.17 billion dollars to 700.87 billion dollars in the reported week.",
-      "url": "https://www.jagranjosh.com/articles/school-assembly-news-headlines-for-december-28-2026-cm-kamal-yojana-south-africa-vs-india-salman-khan-ibps-clerk-and-other-news-1800021182-1",
-      "published_date": "2026-12-27",
-      "source": "Jagran Josh"
+      "id": "D1-S04",
+      "title": "Odisha and Punjab prepare for the National Women's Hockey final",
+      "category": "sports",
+      "summary": "Odisha and Punjab prepared to meet in the final of the National Women's Hockey Championship.",
+      "url": "https://www.thedailyjagran.com/education/news/todays-school-assembly-news-headline-december-27-check-top-national-international-and-sports-news-here-10341421",
+      "published_date": "2026-12-27"
     },
     {
-      "title": "RBI study highlights common banking service complaints",
-      "category": "business",
-      "summary": "An RBI study highlighted issues such as delayed refunds, failed digital payments and delays in closing loan accounts.",
-      "url": "https://www.jagranjosh.com/articles/school-assembly-news-headlines-for-december-28-2026-cm-kamal-yojana-south-africa-vs-india-salman-khan-ibps-clerk-and-other-news-1800021182-1",
-      "published_date": "2026-12-27",
-      "source": "Jagran Josh"
+      "id": "D1-S05",
+      "title": "Smriti Mandhana approaches 5,000 T20I runs",
+      "category": "sports",
+      "summary": "Indian batter Smriti Mandhana stood 77 runs away from becoming the first cricketer to reach 5,000 runs in women's T20 International cricket.",
+      "url": "https://www.thedailyjagran.com/education/news/todays-school-assembly-news-headline-december-27-check-top-national-international-and-sports-news-here-10341421",
+      "published_date": "2026-12-27"
     },
     {
-      "title": "Heavy snow and rain disrupt travel in the western Himalayas",
+      "id": "D1-E01",
+      "title": "Salman Khan reveals the first look of Monster",
+      "category": "entertainment",
+      "summary": "On his birthday, Salman Khan unveiled the first glimpse of Monster, an upcoming action film also featuring Nayanthara, Ronit Roy, Jackie Shroff and Anil Kapoor.",
+      "url": "https://economictimes.indiatimes.com/entertainment/bollywood",
+      "published_date": "2026-12-27"
+    },
+    {
+      "id": "D1-E02",
+      "title": "Shah Rukh Khan's King undergoes changes after controversy",
+      "category": "entertainment",
+      "summary": "The makers of King removed a Durga Puja action sequence following objections and controversy surrounding the film.",
+      "url": "https://indianexpress.com/section/entertainment/",
+      "published_date": "2026-12-27"
+    },
+    {
+      "id": "D1-E03",
+      "title": "Vishal Dadlani will not return to Indian Idol",
+      "category": "entertainment",
+      "summary": "Singer Vishal Dadlani confirmed that he would not return as a judge for the seventeenth season of Indian Idol.",
+      "url": "https://www.hindustantimes.com/entertainment/page-5267",
+      "published_date": "2026-12-27"
+    },
+    {
+      "id": "D1-E04",
+      "title": "Genelia D'Souza responds to the feminism debate",
+      "category": "entertainment",
+      "summary": "Actor Genelia D'Souza clarified her comments about feminism after receiving criticism on social media.",
+      "url": "https://www.hindustantimes.com/entertainment/page-5267",
+      "published_date": "2026-12-27"
+    },
+    {
+      "id": "D1-E05",
+      "title": "Shah Rukh Khan praises Suhana Khan's dedication",
+      "category": "entertainment",
+      "summary": "Shah Rukh Khan shared a glimpse of Suhana Khan's training for King and praised her dedication and hard work.",
+      "url": "https://www.bollywoodhungama.com/features/",
+      "published_date": "2026-12-27"
+    },
+    {
+      "id": "D1-C01",
+      "title": "President Murmu presents national awards to 22 children",
       "category": "current_affairs",
-      "summary": "Heavy snowfall and rain caused travel disruption and triggered weather alerts across parts of the western Himalayas.",
-      "url": "https://allindia.news/news/2026/12/27/",
-      "published_date": "2026-12-27",
-      "source": "AllIndia.news"
+      "summary": "President Droupadi Murmu conferred the Pradhan Mantri Rashtriya Bal Puraskar on 22 children for their achievements.",
+      "url": "https://www.thedailyjagran.com/education/news/todays-school-assembly-news-headline-december-27-check-top-national-international-and-sports-news-here-10341421",
+      "published_date": "2026-12-27"
+    },
+    {
+      "id": "D1-C02",
+      "title": "BJP-SAD alliance secures majority in Chandigarh",
+      "category": "current_affairs",
+      "summary": "The BJP-Shiromani Akali Dal alliance won a majority in the Chandigarh Municipal Corporation election.",
+      "url": "https://www.educationtimes.com/general-knowledge/current-affairs-today-27-december-2026-important-national-and-international-news-updates/amp_articleshow/137070130.cms",
+      "published_date": "2026-12-27"
+    },
+    {
+      "id": "D1-C03",
+      "title": "Meghalaya coal mine explosion triggers rescue operation",
+      "category": "current_affairs",
+      "summary": "Rescue teams continued operations after an explosion at an illegal coal mine in East Jaintia Hills, Meghalaya.",
+      "url": "https://www.educationtimes.com/general-knowledge/current-affairs-today-27-december-2026-important-national-and-international-news-updates/amp_articleshow/137070130.cms",
+      "published_date": "2026-12-27"
+    },
+    {
+      "id": "D1-C04",
+      "title": "India and Georgia discuss stronger cooperation",
+      "category": "current_affairs",
+      "summary": "India and Georgia discussed opportunities to strengthen cooperation in the economy, education and cultural sectors.",
+      "url": "https://www.thedailyjagran.com/education/news/todays-school-assembly-news-headline-december-27-check-top-national-international-and-sports-news-here-10341421",
+      "published_date": "2026-12-27"
+    },
+    {
+      "id": "D1-C05",
+      "title": "Gandhinagar becomes India's first tehsil with piped gas in every village",
+      "category": "current_affairs",
+      "summary": "Gandhinagar became the first tehsil in India to have all its villages connected to piped natural gas.",
+      "url": "https://learnfrenzy.com/current-affairs/daily/2026-12-27",
+      "published_date": "2026-12-27"
     }
   ]
 }

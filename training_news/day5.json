@@ -2,52 +2,124 @@
   "news_date": "2026-12-31",
   "articles": [
     {
-      "title": "Sensex rises 703 points on the final trading day of 2026",
-      "category": "business",
-      "summary": "Indian benchmark equity indices rose on the final trading session of 2026, with the Sensex gaining 703 points and the Nifty closing above 25,300.",
-      "url": "https://newsonair.gov.in/?cat=national&id=NN1264",
-      "published_date": "2026-12-31",
-      "source": "Akashvani News"
-    },
-    {
-      "title": "Russia and Ukraine begin a 48-hour New Year ceasefire",
-      "category": "current_affairs",
-      "summary": "Russia and Ukraine began a 48-hour ceasefire for the New Year and announced a prisoner exchange.",
-      "url": "https://newsonair.gov.in/?cat=national&id=NN1264",
-      "published_date": "2026-12-31",
-      "source": "Akashvani News"
-    },
-    {
-      "title": "Indian men's cricket team secures direct qualification for the 2028 Olympics",
+      "id": "D5-S01",
+      "title": "Magnus Carlsen wins another World Blitz title",
       "category": "sports",
-      "summary": "India's men's cricket team secured direct qualification for the T20 cricket event at the Los Angeles 2028 Olympic Games.",
-      "url": "https://newsonair.gov.in/?cat=national&id=NN1264",
-      "published_date": "2026-12-31",
-      "source": "Akashvani News"
+      "summary": "Norwegian chess grandmaster Magnus Carlsen won his tenth World Blitz Championship title in Istanbul.",
+      "url": "https://indianexpress.com/section/sports/",
+      "published_date": "2026-12-31"
     },
     {
-      "title": "UIDAI extends free email update facility through the Aadhaar app",
-      "category": "technology",
-      "summary": "UIDAI extended the waiver of charges for updating email addresses through the Aadhaar mobile app through December 2027.",
-      "url": "https://newsonair.gov.in/?cat=national&id=NN1264",
-      "published_date": "2026-12-31",
-      "source": "Akashvani News"
-    },
-    {
-      "title": "Magnus Carlsen wins his tenth World Blitz chess title",
+      "id": "D5-S02",
+      "title": "India's cricket teams secure places at LA 2028",
       "category": "sports",
-      "summary": "Magnus Carlsen won a record tenth World Blitz title in Istanbul, while Bodhana Sivanandan finished runner-up in the women's event.",
-      "url": "https://blackbook.co.in/current-affairs/december-2026",
-      "published_date": "2026-12-31",
-      "source": "Blackbook"
+      "summary": "India's men's and women's cricket teams secured places in the cricket competition at the 2028 Los Angeles Olympic Games.",
+      "url": "https://indianexpress.com/section/sports/",
+      "published_date": "2026-12-31"
     },
     {
-      "title": "Indian cinema explores the growing use of artificial intelligence",
+      "id": "D5-S03",
+      "title": "South Africa Women win the T20I series against India",
+      "category": "sports",
+      "summary": "South Africa defeated India by seven wickets in the third T20 International to win the women's series 2-1.",
+      "url": "https://newsonair.gov.in/category/sports/",
+      "published_date": "2026-12-31"
+    },
+    {
+      "id": "D5-S04",
+      "title": "Bodhana Sivanandan wins silver at World Blitz",
+      "category": "sports",
+      "summary": "Young Indian chess player Bodhana Sivanandan won silver in the women's World Blitz Championship.",
+      "url": "https://indianexpress.com/section/sports/",
+      "published_date": "2026-12-31"
+    },
+    {
+      "id": "D5-S05",
+      "title": "India wins men's and women's International Throwball Cup",
+      "category": "sports",
+      "summary": "India won both the men's and women's titles at the International Throwball Cup 2026 in Arunachal Pradesh.",
+      "url": "https://newsonair.gov.in/category/sports/",
+      "published_date": "2026-12-31"
+    },
+    {
+      "id": "D5-E01",
+      "title": "Karan Johar plans a return to film direction",
       "category": "entertainment",
-      "summary": "Industry experts discussed how artificial intelligence is influencing Indian cinema and the opportunities it may create for 2027.",
-      "url": "https://ianslive.in/index.php?param=news%2FHarshvardhan_Ranes_special_appearance_in_Bengal_Tiger-472981%2FENTERTAINMENT%2F15",
-      "published_date": "2026-12-31",
-      "source": "IANS"
+      "summary": "Filmmaker Karan Johar discussed his television work and announced plans to return to directing in 2027.",
+      "url": "https://indianexpress.com/section/entertainment/",
+      "published_date": "2026-12-31"
+    },
+    {
+      "id": "D5-E02",
+      "title": "Paras Kalnawat announces his engagement",
+      "category": "entertainment",
+      "summary": "Television actor Paras Kalnawat announced his engagement to Arunika Khanna and shared photographs.",
+      "url": "https://indianexpress.com/section/entertainment/",
+      "published_date": "2026-12-31"
+    },
+    {
+      "id": "D5-E03",
+      "title": "Hina Khan responds to online criticism",
+      "category": "entertainment",
+      "summary": "Actor Hina Khan responded to claims involving a so-called Kashmir curse and television personality Qazi Touqeer.",
+      "url": "https://indianexpress.com/section/entertainment/",
+      "published_date": "2026-12-31"
+    },
+    {
+      "id": "D5-E04",
+      "title": "Shankar Mahadevan praises Diljit Dosanjh",
+      "category": "entertainment",
+      "summary": "Singer and composer Shankar Mahadevan praised Diljit Dosanjh and discussed his success in music.",
+      "url": "https://ianslive.in/category/entertainment/",
+      "published_date": "2026-12-31"
+    },
+    {
+      "id": "D5-E05",
+      "title": "Deepak Tijori's marriage attracts entertainment headlines",
+      "category": "entertainment",
+      "summary": "Actor Deepak Tijori's marriage to Mandeep Kaur Sandhu attracted attention in entertainment coverage.",
+      "url": "https://ianslive.in/category/entertainment/",
+      "published_date": "2026-12-31"
+    },
+    {
+      "id": "D5-C01",
+      "title": "Centre forms a Delimitation Commission",
+      "category": "current_affairs",
+      "summary": "The Central Government constituted a Delimitation Commission chaired by former Supreme Court judge Satish Chandra Sharma.",
+      "url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-31st-december-2026/",
+      "published_date": "2026-12-31"
+    },
+    {
+      "id": "D5-C02",
+      "title": "Indian Air Force evacuates civilians after avalanches",
+      "category": "current_affairs",
+      "summary": "The Indian Air Force evacuated civilians and transported essential supplies across avalanche-hit areas of Jammu and Kashmir and Ladakh.",
+      "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-31-december-2026-iaf-avalanche-rescue-kashmir-ladakh-delimitation-panel-cuba-us-strikes-jnu-murder-arrest-karnataka-bypoll-11027752/lite/",
+      "published_date": "2026-12-31"
+    },
+    {
+      "id": "D5-C03",
+      "title": "Parliament's Winter Session concludes",
+      "category": "current_affairs",
+      "summary": "Parliament's Winter Session concluded after sittings in both Houses, with several bills passed during the session.",
+      "url": "https://indianexpress.com/archive/2026/12/31/",
+      "published_date": "2026-12-31"
+    },
+    {
+      "id": "D5-C04",
+      "title": "Two earthquakes recorded in Sikkim",
+      "category": "current_affairs",
+      "summary": "Two low-intensity earthquakes struck Sikkim's Namchi district on December 31. Officials reported no immediate damage.",
+      "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-31-december-2026-iaf-avalanche-rescue-kashmir-ladakh-delimitation-panel-cuba-us-strikes-jnu-murder-arrest-karnataka-bypoll-11027752/lite/",
+      "published_date": "2026-12-31"
+    },
+    {
+      "id": "D5-C05",
+      "title": "India discusses trade agreements and international cooperation",
+      "category": "current_affairs",
+      "summary": "The government discussed India's trade agreements and their potential benefits for businesses, exports and international cooperation.",
+      "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-31-december-2026-iaf-avalanche-rescue-kashmir-ladakh-delimitation-panel-cuba-us-strikes-jnu-murder-arrest-karnataka-bypoll-11027752/lite/",
+      "published_date": "2026-12-31"
     }
   ]
 }

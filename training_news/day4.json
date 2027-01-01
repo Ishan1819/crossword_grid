@@ -2,52 +2,124 @@
   "news_date": "2026-12-30",
   "articles": [
     {
-      "title": "Magnus Carlsen questions the rapid-chess format after Pranav's title win",
+      "id": "D4-S01",
+      "title": "V Pranav wins the FIDE World Rapid Chess Championship",
       "category": "sports",
-      "summary": "Magnus Carlsen questioned aspects of the rapid-chess format following V Pranav's World Rapid Championship victory.",
-      "url": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-30-december-2026-mid-day-meals-drop-27-in-5-years-jersey-reaches-final-2027-cricket-world-cup-qualifiers-11025735/",
-      "published_date": "2026-12-30",
-      "source": "The Indian Express"
-    },
-    {
-      "title": "Rajya Sabha passes the Railways Amendment Bill 2026",
-      "category": "current_affairs",
-      "summary": "The Rajya Sabha passed the Railways Amendment Bill 2026, covering high-speed trains and provisions concerning railway property and investigations.",
-      "url": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-30-december-2026-mid-day-meals-drop-27-in-5-years-jersey-reaches-final-2027-cricket-world-cup-qualifiers-11025735/",
-      "published_date": "2026-12-30",
-      "source": "The Indian Express"
-    },
-    {
-      "title": "Special trains help passengers stranded by Kashmir snowfall",
-      "category": "current_affairs",
-      "summary": "Indian Railways operated special trains to help passengers affected by heavy snowfall and transport disruption in Kashmir.",
-      "url": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-30-december-2026-mid-day-meals-drop-27-in-5-years-jersey-reaches-final-2027-cricket-world-cup-qualifiers-11025735/",
-      "published_date": "2026-12-30",
-      "source": "The Indian Express"
-    },
-    {
-      "title": "Mid-day meal coverage declines over five years",
-      "category": "current_affairs",
-      "summary": "Government data showed a decline in the number of meals served and children covered under the PM POSHAN scheme over five years.",
-      "url": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-30-december-2026-mid-day-meals-drop-27-in-5-years-jersey-reaches-final-2027-cricket-world-cup-qualifiers-11025735/",
-      "published_date": "2026-12-30",
-      "source": "The Indian Express"
-    },
-    {
-      "title": "Hockey India League announces free entry for 2027 matches",
-      "category": "sports",
-      "summary": "The Hockey India League announced free spectator entry for its 2027 women's and men's competitions.",
+      "summary": "Indian Grandmaster V Pranav won the FIDE World Rapid Championship in Istanbul, becoming the second Indian to win the Open title.",
       "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-december-30-2026-top-12-national-international-sports-and-business-news/articleshow/137139804.cms",
-      "published_date": "2026-12-30",
-      "source": "Times of India Education Times"
+      "published_date": "2026-12-30"
     },
     {
-      "title": "RBI report records a lower gross NPA ratio for banks",
-      "category": "business",
-      "summary": "A report on banking in India recorded the gross non-performing asset ratio of scheduled commercial banks at 1.5 percent by September 2026.",
-      "url": "https://user.freejobalert.com/downloads/current-affairs-december-2026.pdf?v=1798505414#page=41",
-      "published_date": "2026-12-30",
-      "source": "FreeJobAlert current affairs PDF"
+      "id": "D4-S02",
+      "title": "R Praggnanandhaa competes in the World Blitz Championship",
+      "category": "sports",
+      "summary": "Indian chess player R Praggnanandhaa competed in the World Blitz Championship in Istanbul.",
+      "url": "https://www.mykhel.com/more-sports/december-30-sports-bulletin-2026-south-africa-bounce-back-against-england-man-city-held-by-everton-463421.html",
+      "published_date": "2026-12-30"
+    },
+    {
+      "id": "D4-S03",
+      "title": "Hockey India League announces free entry",
+      "category": "sports",
+      "summary": "Hockey India League announced free spectator entry for its men's and women's competitions scheduled for January 2027.",
+      "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-december-30-2026-top-12-national-international-sports-and-business-news/articleshow/137139804.cms",
+      "published_date": "2026-12-30"
+    },
+    {
+      "id": "D4-S04",
+      "title": "Government retains citizenship rules for Indian football selection",
+      "category": "sports",
+      "summary": "The government retained the requirement for Indian citizenship for players representing the country in international football.",
+      "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-december-30-2026-top-12-national-international-sports-and-business-news/articleshow/137139804.cms",
+      "published_date": "2026-12-30"
+    },
+    {
+      "id": "D4-S05",
+      "title": "Magnus Carlsen and Indian players compete in world chess events",
+      "category": "sports",
+      "summary": "Magnus Carlsen and Indian grandmasters competed in international chess events, with the World Rapid and Blitz championships drawing attention.",
+      "url": "https://www.mykhel.com/more-sports/december-30-sports-bulletin-2026-south-africa-bounce-back-against-england-man-city-held-by-everton-463421.html",
+      "published_date": "2026-12-30"
+    },
+    {
+      "id": "D4-E01",
+      "title": "Deepak Tijori announces his marriage",
+      "category": "entertainment",
+      "summary": "Actor and filmmaker Deepak Tijori announced his marriage to Mandeep Kaur Sandhu.",
+      "url": "https://ianslive.in/category/Entertainment/6",
+      "published_date": "2026-12-30"
+    },
+    {
+      "id": "D4-E02",
+      "title": "Selvaraghavan announces separation",
+      "category": "entertainment",
+      "summary": "Filmmaker and actor Selvaraghavan announced his separation from Gitanjali Raman.",
+      "url": "https://ianslive.in/category/Entertainment/6",
+      "published_date": "2026-12-30"
+    },
+    {
+      "id": "D4-E03",
+      "title": "Subhash Ghai revisits his film Hero",
+      "category": "entertainment",
+      "summary": "Filmmaker Subhash Ghai reflected on his film Hero and discussed its influence on film promotion and branding.",
+      "url": "https://ianslive.in/category/Entertainment/6",
+      "published_date": "2026-12-30"
+    },
+    {
+      "id": "D4-E04",
+      "title": "Himesh Reshammiya shares a message for young singers",
+      "category": "entertainment",
+      "summary": "Singer and composer Himesh Reshammiya encouraged young singers to pursue their musical ambitions.",
+      "url": "https://ianslive.in/category/Entertainment/6",
+      "published_date": "2026-12-30"
+    },
+    {
+      "id": "D4-E05",
+      "title": "Dhibu Ninan Thomas recalls meeting Rajinikanth",
+      "category": "entertainment",
+      "summary": "Music composer Dhibu Ninan Thomas shared memories of meeting actor Rajinikanth.",
+      "url": "https://ianslive.in/category/Entertainment/6",
+      "published_date": "2026-12-30"
+    },
+    {
+      "id": "D4-C01",
+      "title": "Supreme Court directs states to improve school hygiene",
+      "category": "current_affairs",
+      "summary": "The Supreme Court directed states and Union Territories to improve school hygiene, sanitation and accessible toilet facilities.",
+      "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-december-30-2026-top-12-national-international-sports-and-business-news/articleshow/137139804.cms",
+      "published_date": "2026-12-30"
+    },
+    {
+      "id": "D4-C02",
+      "title": "Centre asks NTA to pause NEET computer-test centre proposal",
+      "category": "current_affairs",
+      "summary": "The government asked the National Testing Agency to pause its proposal for computer-based NEET UG 2027 test centres.",
+      "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-december-30-2026-top-12-national-international-sports-and-business-news/articleshow/137139804.cms",
+      "published_date": "2026-12-30"
+    },
+    {
+      "id": "D4-C03",
+      "title": "China hosts Cambodia-Thailand peace discussions",
+      "category": "current_affairs",
+      "summary": "China hosted discussions involving Cambodia and Thailand focused on peace and regional stability.",
+      "url": "https://www.nextias.com/ca/headlines-of-the-day/30-12-2026/91880",
+      "published_date": "2026-12-30"
+    },
+    {
+      "id": "D4-C04",
+      "title": "Atal Pension Yojana crosses ten crore enrolments",
+      "category": "current_affairs",
+      "summary": "The Atal Pension Yojana crossed ten crore gross enrolments, marking a milestone for the government-backed pension scheme.",
+      "url": "https://www.nextias.com/ca/headlines-of-the-day/30-12-2026/91880",
+      "published_date": "2026-12-30"
+    },
+    {
+      "id": "D4-C05",
+      "title": "Tamil Nadu declares the state drought-hit",
+      "category": "current_affairs",
+      "summary": "The Tamil Nadu government declared the entire state drought-hit following a monsoon rainfall deficit.",
+      "url": "https://www.nextias.com/ca/headlines-of-the-day/30-12-2026/91880",
+      "published_date": "2026-12-30"
     }
   ]
 }

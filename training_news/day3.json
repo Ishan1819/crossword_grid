@@ -2,52 +2,124 @@
   "news_date": "2026-12-29",
   "articles": [
     {
-      "title": "V Pranav wins the 2026 World Rapid Chess Championship",
+      "id": "D3-S01",
+      "title": "V Pranav wins the World Rapid Chess Championship",
       "category": "sports",
-      "summary": "Indian Grandmaster V Pranav won the World Rapid title in Istanbul, becoming the second Indian after Viswanathan Anand to win the Open crown.",
-      "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-december-30-2026-top-12-national-international-sports-and-business-news/articleshow/137139804.cms",
-      "published_date": "2026-12-29",
-      "source": "Times of India Education Times"
+      "summary": "Indian Grandmaster V Pranav won the 2026 FIDE World Rapid Championship in Istanbul.",
+      "url": "https://www.educationtimes.com/general-knowledge/current-affairs-today-29-december-2026-important-national-and-international-news-updates/amp_articleshow/137121539.cms",
+      "published_date": "2026-12-29"
     },
     {
-      "title": "RBI asks NBFCs to strengthen governance and risk management",
-      "category": "business",
-      "summary": "The Reserve Bank of India asked non-banking financial companies to improve governance, risk management and customer services.",
-      "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-december-30-2026-top-12-national-international-sports-and-business-news/articleshow/137139804.cms",
-      "published_date": "2026-12-29",
-      "source": "Times of India Education Times"
-    },
-    {
-      "title": "Bandhan Bank reports a cybersecurity incident",
-      "category": "business",
-      "summary": "Bandhan Bank reported a cybersecurity incident detected on December 28 and said its preliminary assessment found banking operations unaffected.",
-      "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-december-30-2026-top-12-national-international-sports-and-business-news/articleshow/137139804.cms",
-      "published_date": "2026-12-29",
-      "source": "Times of India Education Times"
-    },
-    {
-      "title": "PV Sindhu ends her coaching partnership with Irwansyah",
+      "id": "D3-S02",
+      "title": "R Praggnanandhaa competes in the World Rapid Championship",
       "category": "sports",
-      "summary": "Badminton player PV Sindhu ended her two-year coaching partnership with Irwansyah.",
-      "url": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-30-december-2026-mid-day-meals-drop-27-in-5-years-jersey-reaches-final-2027-cricket-world-cup-qualifiers-11025735/lite/",
-      "published_date": "2026-12-29",
-      "source": "The Indian Express"
+      "summary": "Indian chess grandmaster R Praggnanandhaa competed in the World Rapid Championship and faced fellow Indian players.",
+      "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-december-29-2026-top-12-national-international-sports-and-business-news/amp_articleshow/137109485.cms",
+      "published_date": "2026-12-29"
     },
     {
-      "title": "China hosts a trilateral peace meeting with Cambodia and Thailand",
+      "id": "D3-S03",
+      "title": "India Women face South Africa in the second T20I",
+      "category": "sports",
+      "summary": "India Women continued their T20 International series against South Africa following their victory in the opening match.",
+      "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-december-29-2026-top-12-national-international-sports-and-business-news/amp_articleshow/137109485.cms",
+      "published_date": "2026-12-29"
+    },
+    {
+      "id": "D3-S04",
+      "title": "New Zealand and Australia continue the Melbourne Test",
+      "category": "sports",
+      "summary": "New Zealand and Australia continued their third Test at the Melbourne Cricket Ground, with Tom Blundell scoring a century.",
+      "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-december-29-2026-top-12-national-international-sports-and-business-news/amp_articleshow/137109485.cms",
+      "published_date": "2026-12-29"
+    },
+    {
+      "id": "D3-S05",
+      "title": "Rajasthan defeat Chhattisgarh in a Super Over",
+      "category": "sports",
+      "summary": "Rajasthan defeated Chhattisgarh in a Vijay Hazare Trophy match after the teams finished their innings level.",
+      "url": "https://www.educationtimes.com/news/school-assembly-news-headlines-for-december-29-2026-top-12-national-international-sports-and-business-news/amp_articleshow/137109485.cms",
+      "published_date": "2026-12-29"
+    },
+    {
+      "id": "D3-E01",
+      "title": "Shah Rukh Khan's King crosses a box-office milestone",
+      "category": "entertainment",
+      "summary": "Shah Rukh Khan's film King continued its box-office run, with reports covering its worldwide collections.",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/page-2119",
+      "published_date": "2026-12-29"
+    },
+    {
+      "id": "D3-E02",
+      "title": "Arshad Warsi praises Shah Rukh Khan's King",
+      "category": "entertainment",
+      "summary": "Actor Arshad Warsi described King as a visual spectacle while discussing the film and its controversial action sequence.",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/page-2119",
+      "published_date": "2026-12-29"
+    },
+    {
+      "id": "D3-E03",
+      "title": "Akshay Kumar shares a birthday message for Twinkle Khanna",
+      "category": "entertainment",
+      "summary": "Actor Akshay Kumar shared a romantic birthday message for his wife Twinkle Khanna on her 53rd birthday.",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/page-2119",
+      "published_date": "2026-12-29"
+    },
+    {
+      "id": "D3-E04",
+      "title": "Javed Akhtar comments on international politics",
+      "category": "entertainment",
+      "summary": "Writer and lyricist Javed Akhtar criticised Donald Trump over US military action against Cuba.",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/page-2119",
+      "published_date": "2026-12-29"
+    },
+    {
+      "id": "D3-E05",
+      "title": "Taapsee Pannu discusses Genelia Deshmukh's online criticism",
+      "category": "entertainment",
+      "summary": "Actor Taapsee Pannu discussed the feminism debate and the online criticism directed at Genelia Deshmukh.",
+      "url": "https://www.hindustantimes.com/entertainment/bollywood/page-2119",
+      "published_date": "2026-12-29"
+    },
+    {
+      "id": "D3-C01",
+      "title": "India and Bangladesh face diplomatic tensions",
       "category": "current_affairs",
-      "summary": "China hosted Cambodia and Thailand for a trilateral meeting focused on peace and regional dialogue.",
-      "url": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-30-december-2026-mid-day-meals-drop-27-in-5-years-jersey-reaches-final-2027-cricket-world-cup-qualifiers-11025735/lite/",
-      "published_date": "2026-12-29",
-      "source": "The Indian Express"
+      "summary": "Developments involving former Bangladesh Prime Minister Sheikh Hasina's attempted return created fresh diplomatic exchanges.",
+      "url": "https://www.educationtimes.com/general-knowledge/current-affairs-today-29-december-2026-important-national-and-international-news-updates/amp_articleshow/137121539.cms",
+      "published_date": "2026-12-29"
     },
     {
-      "title": "Jersey reaches the final qualification stage for the 2027 ODI World Cup",
-      "category": "sports",
-      "summary": "Jersey reached the final qualification stage for the 2027 Cricket World Cup after gaining one-day international status.",
-      "url": "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-30-december-2026-mid-day-meals-drop-27-in-5-years-jersey-reaches-final-2027-cricket-world-cup-qualifiers-11025735/lite/",
-      "published_date": "2026-12-29",
-      "source": "The Indian Express"
+      "id": "D3-C02",
+      "title": "Parliament passes three GST amendment bills",
+      "category": "current_affairs",
+      "summary": "Parliament cleared amendments to the Central GST, Integrated GST and Union Territory GST laws.",
+      "url": "https://saachibaat.com/politics/todays-top-news-29-december-2026/",
+      "published_date": "2026-12-29"
+    },
+    {
+      "id": "D3-C03",
+      "title": "Rajya Sabha passes the Railways Amendment Bill",
+      "category": "current_affairs",
+      "summary": "The Rajya Sabha passed the Railways Amendment Bill, covering railway safety, property protection and the legal framework for high-speed rail.",
+      "url": "https://saachibaat.com/politics/todays-top-news-29-december-2026/",
+      "published_date": "2026-12-29"
+    },
+    {
+      "id": "D3-C04",
+      "title": "President Murmu presents the National Water Awards",
+      "category": "current_affairs",
+      "summary": "President Droupadi Murmu presented the seventh National Water Awards for 2025 to 69 winners at Vigyan Bhawan in New Delhi.",
+      "url": "https://saachibaat.com/politics/todays-top-news-29-december-2026/",
+      "published_date": "2026-12-29"
+    },
+    {
+      "id": "D3-C05",
+      "title": "RBI-regulated entities report cybersecurity incidents",
+      "category": "current_affairs",
+      "summary": "The Finance Ministry shared information with Parliament about cybersecurity incidents reported by entities regulated by the Reserve Bank of India.",
+      "url": "https://www.educationtimes.com/general-knowledge/current-affairs-today-29-december-2026-important-national-and-international-news-updates/amp_articleshow/137121539.cms",
+      "published_date": "2026-12-29"
     }
   ]
 }
