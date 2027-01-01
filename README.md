@@ -27,6 +27,9 @@ Do not start training unless this reports success for both models.
 
 This runs five training rounds from the existing `training_news\day1.json`
 through `training_news\day5.json`, then persists the creator state and improvement log.
+Before each new puzzle, the console reports the previous round's learning and
+active creator settings; after each round, it reports any strategy changes.
+Answer lengths are selected to fit a connected 9x9 grid rather than a fixed slot pattern.
 After supplying three unseen files in `final_news\day1.json` through `day3.json`,
 run:
 

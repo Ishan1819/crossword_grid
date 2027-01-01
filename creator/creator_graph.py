@@ -21,7 +21,8 @@ def create_creator_agent(creator_llm):
     )
 
 
-def generate_puzzle(news: dict, state: dict, creator_llm) -> dict:
+def generate_puzzle(news: dict, state: dict, creator_llm,
+                    learning_history: list[dict] | None = None) -> dict:
     creator_agent = create_creator_agent(creator_llm)
     analyzed = analyze_news(news)
     articles_for_selection = [
@@ -36,17 +37,23 @@ def generate_puzzle(news: dict, state: dict, creator_llm) -> dict:
     base_message = (
         f"News date: {analyzed['news_date']}\n"
         f"Creator learning settings: {state}\n"
+        f"Recent learning history: {(learning_history or [])[-3:]}\n"
         f"Articles (JSON): {articles_for_selection}"
     )
+    rejected_selections = []
     last_error = None
-    for attempt in range(3):
+    for attempt in range(5):
+        words = []
         message = base_message
-        if last_error is not None:
+        if rejected_selections:
             message += (
-                f"\nThe previous selection was rejected: {last_error}. "
-                "Keep using the supplied articles and state. Replace the rejected "
-                "answers or rewrite their clues so no normalized answer appears "
-                "anywhere in its clue; preserve the required slot lengths and crossings."
+                f"\nRejected selections and reasons: {rejected_selections}. "
+                "Do not repeat a rejected set. Keep using the supplied news and "
+                "learning settings. Select shorter words with more matching "
+                "letters so all eight can cross in one connected 9x9 grid. "
+                "Prefer answers of 3 to 7 letters; every answer must be no more "
+                "than 9 letters and appear in the supplied articles. Ensure no "
+                "normalized answer appears anywhere in its clue."
             )
         agent_result = creator_agent.invoke({
             "messages": [{"role": "user", "content": message}]
@@ -61,8 +68,15 @@ def generate_puzzle(news: dict, state: dict, creator_llm) -> dict:
             break
         except ValueError as exc:
             last_error = exc
+            rejected_selections.append({
+                "answers": [word.answer for word in selection.words],
+                "reason": str(exc),
+            })
     else:
-        raise RuntimeError(f"Creator could not produce a valid crossword after 3 attempts: {last_error}")
+        raise RuntimeError(
+            "Creator could not produce a valid crossword after 5 attempts: "
+            f"{last_error}; rejected selections: {rejected_selections}"
+        )
     puzzle["puzzle_id"] = ""
     puzzle["news_date"] = news["news_date"]
     puzzle["plays"] = []

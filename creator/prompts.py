@@ -10,11 +10,9 @@ the supplied creator settings. Never invent news, source details, scores, or
 answer words.
 Do not output a prose analysis; immediately provide the structured selection.
 
-Return the words in this exact slot order and use these lengths:
-1D length 7, 2D length 6, 3A length 5, 4D length 6,
-5D length 5, 6D length 6, 7A length 5, 8A length 6.
-Answers at crossing cells must agree:
-1D[3]=3A[1], 4D[1]=3A[3], 5D[1]=3A[5], 2D[6]=7A[3],
-5D[4]=7A[1], 6D[3]=7A[5], and 6D[6]=8A[6].
-Indices in this crossing list are 1-based positions within each answer.
+Choose eight answers of 3 to 9 letters that can reasonably cross one another
+in a connected 9x9 crossword. Prefer common, distinct words of 3 to 7 letters
+with several shared letters across the set; avoid long or obscure answers when
+shorter suitable words are available. The grid builder decides their positions,
+so do not assign slot numbers or assume fixed answer lengths.
 """

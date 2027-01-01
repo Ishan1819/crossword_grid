@@ -36,3 +36,21 @@ def test_grid_contains_eight_connected_words():
     assert len(puzzle["words"]) == 8
     assert generate_intersection_map(puzzle)
     assert check(puzzle) == []
+
+
+def test_grid_places_mixed_length_answers_without_fixed_layout():
+    source = ArticleModel(title="Test", url="https://example.com/test",
+                         published_date="2027-01-01", topic="current_affairs")
+    answers = ["INDIA", "RBI", "BANK", "SINDHU",
+               "CHINA", "JERSEY", "WON", "ASKED"]
+    words = [
+        WordModel(answer=answer, clue=f"Clue {index}",
+                  topic="current_affairs", source=source)
+        for index, answer in enumerate(answers)
+    ]
+
+    puzzle = build_crossword_grid(words)
+
+    assert len(puzzle["grid"]) == 9
+    assert all(len(row) == 9 for row in puzzle["grid"])
+    assert {word["answer"] for word in puzzle["words"]} == set(answers)

@@ -214,5 +214,304 @@
       "avoid_obscure_references": true,
       "round": 2
     }
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-29",
+    "persona_scores": {
+      "sports_fan": 2,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 3
+    },
+    "persona_results": {
+      "sports_fan": {
+        "attempts": 5,
+        "correct": 2,
+        "incorrect": 3,
+        "target_status": "below_target"
+      },
+      "entertainment_fan": {
+        "attempts": 8,
+        "correct": 4,
+        "incorrect": 4,
+        "target_status": "below_target"
+      },
+      "current_affairs_fan": {
+        "attempts": 8,
+        "correct": 3,
+        "incorrect": 5,
+        "target_status": "below_target"
+      }
+    },
+    "topic_wise_performance": {
+      "sports": {
+        "correct": 5,
+        "attempts": 15,
+        "success_rate": 0.333
+      },
+      "current_affairs": {
+        "correct": 4,
+        "attempts": 6,
+        "success_rate": 0.667
+      }
+    },
+    "difficult_clues": [
+      {
+        "clue_id": "3A",
+        "misses": 3
+      },
+      {
+        "clue_id": "2D",
+        "misses": 3
+      },
+      {
+        "clue_id": "3D",
+        "misses": 2
+      },
+      {
+        "clue_id": "7A",
+        "misses": 2
+      },
+      {
+        "clue_id": "5D",
+        "misses": 2
+      }
+    ],
+    "observations": [
+      "sports_fan: 2 correct, status below_target",
+      "entertainment_fan: 4 correct, status below_target",
+      "current_affairs_fan: 3 correct, status below_target"
+    ],
+    "creator_learned": "Prioritize clearer, less obscure clues and more accessible answers",
+    "what_changed": {
+      "round": {
+        "from": 2,
+        "to": 3
+      }
+    },
+    "why": "Changes are based only on deterministic persona and topic results.",
+    "previous_settings": {
+      "preferred_topics": [
+        "sports",
+        "entertainment",
+        "current_affairs"
+      ],
+      "clue_style": "clear_direct_news_summary",
+      "difficulty": "easier",
+      "avoid_obscure_references": true,
+      "round": 2
+    },
+    "updated_settings": {
+      "preferred_topics": [
+        "sports",
+        "entertainment",
+        "current_affairs"
+      ],
+      "clue_style": "clear_direct_news_summary",
+      "difficulty": "easier",
+      "avoid_obscure_references": true,
+      "round": 3
+    }
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-30",
+    "persona_scores": {
+      "sports_fan": 2,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 0
+    },
+    "persona_results": {
+      "sports_fan": {
+        "attempts": 6,
+        "correct": 2,
+        "incorrect": 4,
+        "target_status": "below_target"
+      },
+      "entertainment_fan": {
+        "attempts": 8,
+        "correct": 2,
+        "incorrect": 6,
+        "target_status": "below_target"
+      },
+      "current_affairs_fan": {
+        "attempts": 6,
+        "correct": 0,
+        "incorrect": 6,
+        "target_status": "below_target"
+      }
+    },
+    "topic_wise_performance": {
+      "sports": {
+        "correct": 4,
+        "attempts": 7,
+        "success_rate": 0.571
+      },
+      "current_affairs": {
+        "correct": 0,
+        "attempts": 13,
+        "success_rate": 0.0
+      }
+    },
+    "difficult_clues": [
+      {
+        "clue_id": "8A",
+        "misses": 3
+      },
+      {
+        "clue_id": "1D",
+        "misses": 3
+      },
+      {
+        "clue_id": "3D",
+        "misses": 3
+      },
+      {
+        "clue_id": "6D",
+        "misses": 3
+      },
+      {
+        "clue_id": "4D",
+        "misses": 2
+      },
+      {
+        "clue_id": "2A",
+        "misses": 2
+      }
+    ],
+    "observations": [
+      "sports_fan: 2 correct, status below_target",
+      "entertainment_fan: 2 correct, status below_target",
+      "current_affairs_fan: 0 correct, status below_target"
+    ],
+    "creator_learned": "Prioritize clearer, less obscure clues and more accessible answers",
+    "what_changed": {
+      "round": {
+        "from": 3,
+        "to": 4
+      }
+    },
+    "why": "Changes are based only on deterministic persona and topic results.",
+    "previous_settings": {
+      "preferred_topics": [
+        "sports",
+        "entertainment",
+        "current_affairs"
+      ],
+      "clue_style": "clear_direct_news_summary",
+      "difficulty": "easier",
+      "avoid_obscure_references": true,
+      "round": 3
+    },
+    "updated_settings": {
+      "preferred_topics": [
+        "sports",
+        "entertainment",
+        "current_affairs"
+      ],
+      "clue_style": "clear_direct_news_summary",
+      "difficulty": "easier",
+      "avoid_obscure_references": true,
+      "round": 4
+    }
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-31",
+    "persona_scores": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 6
+    },
+    "persona_results": {
+      "sports_fan": {
+        "attempts": 8,
+        "correct": 4,
+        "incorrect": 4,
+        "target_status": "below_target"
+      },
+      "entertainment_fan": {
+        "attempts": 8,
+        "correct": 4,
+        "incorrect": 4,
+        "target_status": "below_target"
+      },
+      "current_affairs_fan": {
+        "attempts": 8,
+        "correct": 6,
+        "incorrect": 2,
+        "target_status": "within_target"
+      }
+    },
+    "topic_wise_performance": {
+      "sports": {
+        "correct": 3,
+        "attempts": 6,
+        "success_rate": 0.5
+      },
+      "current_affairs": {
+        "correct": 11,
+        "attempts": 15,
+        "success_rate": 0.733
+      },
+      "entertainment": {
+        "correct": 0,
+        "attempts": 3,
+        "success_rate": 0.0
+      }
+    },
+    "difficult_clues": [
+      {
+        "clue_id": "3A",
+        "misses": 3
+      },
+      {
+        "clue_id": "5D",
+        "misses": 3
+      },
+      {
+        "clue_id": "8A",
+        "misses": 2
+      },
+      {
+        "clue_id": "4D",
+        "misses": 2
+      }
+    ],
+    "observations": [
+      "sports_fan: 4 correct, status below_target",
+      "entertainment_fan: 4 correct, status below_target",
+      "current_affairs_fan: 6 correct, status within_target"
+    ],
+    "creator_learned": "Prioritize clearer, less obscure clues and more accessible answers",
+    "what_changed": {
+      "round": {
+        "from": 4,
+        "to": 5
+      }
+    },
+    "why": "Changes are based only on deterministic persona and topic results.",
+    "previous_settings": {
+      "preferred_topics": [
+        "sports",
+        "entertainment",
+        "current_affairs"
+      ],
+      "clue_style": "clear_direct_news_summary",
+      "difficulty": "easier",
+      "avoid_obscure_references": true,
+      "round": 4
+    },
+    "updated_settings": {
+      "preferred_topics": [
+        "sports",
+        "entertainment",
+        "current_affairs"
+      ],
+      "clue_style": "clear_direct_news_summary",
+      "difficulty": "easier",
+      "avoid_obscure_references": true,
+      "round": 5
+    }
   }
 ]

@@ -52,9 +52,9 @@ def public_puzzle(puzzle: dict) -> dict:
 
 
 def run_one_round(puzzle_id: str, news: dict, state: dict,
-                  creator_llm, player_llm):
+                  creator_llm, player_llm, learning_history: list[dict] | None = None):
     news = analyze_news(news)
-    puzzle = generate_puzzle(news, state, creator_llm)
+    puzzle = generate_puzzle(news, state, creator_llm, learning_history)
     puzzle["puzzle_id"] = puzzle_id
     private_key = {word["id"]: word for word in puzzle["words"]}
     intersection_map = generate_intersection_map(puzzle)
@@ -80,6 +80,58 @@ def validate_final(puzzle: dict) -> list[str]:
     return check(puzzle)
 
 
+def _behavior_changes(entry: dict) -> dict:
+    return {
+        key: change for key, change in entry.get("what_changed", {}).items()
+        if key != "round"
+    }
+
+
+def _print_creator_settings(state: dict) -> None:
+    print(
+        "  Active creator settings: "
+        f"difficulty={state.get('difficulty')}, "
+        f"clue_style={state.get('clue_style')}, "
+        f"avoid_obscure_references={state.get('avoid_obscure_references')}, "
+        f"preferred_topics={state.get('preferred_topics')}"
+    )
+
+
+def _print_previous_learning(round_number: int, state: dict,
+                             history: list[dict]) -> None:
+    if history:
+        latest = history[-1]
+        print(
+            f"Before round {round_number}, Creator is using learning from "
+            f"round {latest.get('round')} ({latest.get('news_date')}): "
+            f"{latest.get('creator_learned')}"
+        )
+        print(f"  Previous persona scores: {latest.get('persona_scores')}")
+        changes = _behavior_changes(latest)
+        if changes:
+            print(f"  Previous update changed strategy settings: {changes}")
+        else:
+            print("  Previous update made no additional strategy-setting changes.")
+    else:
+        print(f"Before round {round_number}, no prior learning history is available.")
+    _print_creator_settings(state)
+
+
+def _print_round_learning(round_number: int, plays: list[dict], state: dict,
+                          entry: dict) -> None:
+    print(
+        f"Round {round_number} completed: "
+        + ", ".join(f"{play['persona']}={play['words_solved']}" for play in plays)
+    )
+    changes = _behavior_changes(entry)
+    if changes:
+        print(f"  Creator strategy changes for the next puzzle: {changes}")
+    else:
+        print("  No additional Creator strategy settings changed for the next puzzle.")
+    print(f"  Learning note: {entry.get('creator_learned')}")
+    _print_creator_settings(state)
+
+
 def run_training() -> None:
     state_path = ROOT / "state" / "creator_state.json"
     log_path = ROOT / "logs" / "improvement_log.json"
@@ -92,34 +144,36 @@ def run_training() -> None:
     if missing:
         raise RuntimeError("Missing training news files:\n" + "\n".join(missing))
 
-    logged_rounds = load_json(log_path, [])
-    if not isinstance(logged_rounds, list):
+    learning_history = load_json(log_path, [])
+    if not isinstance(learning_history, list):
         raise RuntimeError(f"Improvement log is not a JSON list: {log_path}")
-    completed_dates = {entry.get("news_date") for entry in logged_rounds}
+    completed_dates = {entry.get("news_date") for entry in learning_history}
     for round_number, news_path in enumerate(training_files, start=1):
         news = load_news(news_path)
         if news["news_date"] in completed_dates:
             print(f"Round {round_number} already completed for {news['news_date']}; skipping")
             continue
         state = load_creator_state(state_path)
+        _print_previous_learning(round_number, state, learning_history)
         puzzle, analysis, plays = run_one_round(
-            f"training-{round_number}", news, state, creator_llm, player_llm
+            f"training-{round_number}", news, state, creator_llm, player_llm,
+            learning_history,
         )
         state = learning_update(
             round_number, news["news_date"], analysis, plays,
             state, state_path, log_path,
         )
         completed_dates.add(news["news_date"])
-        print(
-            f"Round {round_number} completed: "
-            + ", ".join(f"{play['persona']}={play['words_solved']}" for play in plays)
-            + f"; creator update={state['difficulty']}/{state['clue_style']}"
-        )
+        learning_history = load_json(log_path, [])
+        _print_round_learning(round_number, plays, state, learning_history[-1])
 
 
 def run_final() -> None:
     state_path = ROOT / "state" / "creator_state.json"
     state = load_creator_state(state_path)
+    learning_history = load_json(ROOT / "logs" / "improvement_log.json", [])
+    if not isinstance(learning_history, list):
+        raise RuntimeError("Improvement log is not a JSON list")
     creator_llm = create_creator_llm()
     player_llm = create_player_llm()
     final_dir = ROOT / "final_news"
@@ -141,7 +195,8 @@ def run_final() -> None:
     output_dir.mkdir(parents=True, exist_ok=True)
     for index, news in enumerate(final_news, start=1):
         puzzle, _analysis, _plays = run_one_round(
-            f"final-{index}", news, state, creator_llm, player_llm
+            f"final-{index}", news, state, creator_llm, player_llm,
+            learning_history,
         )
         output_path = output_dir / f"final-{index}.json"
         atomic_write_json(output_path, puzzle)

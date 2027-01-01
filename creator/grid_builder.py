@@ -4,6 +4,7 @@ from itertools import permutations
 
 SIZE = 9
 DIRECTIONS = (("across", 0, 1), ("down", 1, 0))
+MAX_SEARCH_NODES = 200_000
 
 
 def _fits(grid: list[list[str]], answer: str, row: int, col: int,
@@ -109,7 +110,7 @@ def build_crossword_grid(words: list[WordModel]) -> dict:
     def search(remaining: list[WordModel]) -> bool:
         nonlocal search_nodes
         search_nodes += 1
-        if search_nodes > 20_000:
+        if search_nodes > MAX_SEARCH_NODES:
             return False
         if not remaining:
             return set(_numbered_runs(grid)) == {word.answer for word in words}
@@ -117,39 +118,55 @@ def build_crossword_grid(words: list[WordModel]) -> dict:
             (word, _placements(grid, word.answer))
             for word in remaining
         ]
-        options_by_word = [(word, options) for word, options in options_by_word if options]
+        options_by_word = sorted(
+            ((word, options) for word, options in options_by_word if options),
+            key=lambda item: len(item[1]),
+        )
         if not options_by_word:
             return False
-        word, options = min(options_by_word, key=lambda item: len(item[1]))
-        for r, c, direction in options:
-            changed = place(word, r, c, direction)
-            next_remaining = [candidate for candidate in remaining if candidate is not word]
-            if search(next_remaining):
-                return True
-            remove(word, changed)
+        for word, options in options_by_word:
+            for r, c, direction in options:
+                changed = place(word, r, c, direction)
+                next_remaining = [candidate for candidate in remaining if candidate is not word]
+                if search(next_remaining):
+                    return True
+                remove(word, changed)
+                if search_nodes > MAX_SEARCH_NODES:
+                    return False
         return False
 
     solved = False
     for first in words:
-        first_row, first_col = 4, (SIZE - len(first.answer)) // 2
-        first_changed = place(first, first_row, first_col, "across")
-        second_words = [word for word in words if word is not first]
-        for second in second_words:
-            for r, c, direction in _placements(grid, second.answer):
-                second_changed = place(second, r, c, direction)
-                remaining = [
-                    word for word in words
-                    if word is not first and word is not second
-                ]
-                if search(remaining):
-                    solved = True
+        for first_row in range(SIZE):
+            for first_col in range(SIZE - len(first.answer) + 1):
+                first_changed = place(first, first_row, first_col, "across")
+                second_words = [word for word in words if word is not first]
+                for second in second_words:
+                    for r, c, direction in _placements(grid, second.answer):
+                        second_changed = place(second, r, c, direction)
+                        remaining = [
+                            word for word in words
+                            if word is not first and word is not second
+                        ]
+                        if search(remaining):
+                            solved = True
+                            break
+                        remove(second, second_changed)
+                        if search_nodes > MAX_SEARCH_NODES:
+                            break
+                    if solved or search_nodes > MAX_SEARCH_NODES:
+                        break
+                if solved:
                     break
-                remove(second, second_changed)
+                remove(first, first_changed)
+                if search_nodes > MAX_SEARCH_NODES:
+                    break
             if solved:
                 break
-        if solved:
+            if search_nodes > MAX_SEARCH_NODES:
+                break
+        if solved or search_nodes > MAX_SEARCH_NODES:
             break
-        remove(first, first_changed)
 
     if not solved:
         slots = [
@@ -180,7 +197,15 @@ def build_crossword_grid(words: list[WordModel]) -> dict:
                 solution = (candidate, assignment, slots)
                 break
         if solution is None:
-            raise ValueError("Could not place eight connected words in the 9x9 grid")
+            answer_lengths = ", ".join(
+                f"{word.answer}({len(word.answer)})" for word in words
+            )
+            raise ValueError(
+                "Could not place eight connected words in the 9x9 grid. "
+                f"Selected answers and lengths: {answer_lengths}. "
+                "Choose a different set of eight 3-to-7-letter news words with "
+                "more shared letters; no fixed slot lengths are required."
+            )
         grid, assignment, slots = solution
         result_words = []
         for word, (clue_id, direction, row, col, _length) in zip(assignment, slots):
